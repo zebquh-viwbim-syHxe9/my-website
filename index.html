@@ -1,1 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdVision - Рекламное агентство</title>
+<meta name="description" content="Профессиональная реклама для вашего бизнеса. Google Ads, социальные сети, SEO и создание сайтов.">
 
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:20px 10%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.services{
+    padding:80px 10%;
+}
+
+.services h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.about{
+    padding:80px 10%;
+    background:white;
+    text-align:center;
+}
+
+.contact{
+    padding:80px 10%;
+    text-align:center;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">AdVision</div>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Реклама, которая приносит клиентов</h1>
+<p>Продвижение бизнеса в Google, социальных сетях и интернете.</p>
+<a href="#contact" class="btn">Связаться</a>
+</section>
+
+<section class="services">
+<h2>Наши услуги</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Google Ads</h3>
+<p>Настройка и ведение рекламных кампаний.</p>
+</div>
+
+<div class="card">
+<h3>SEO</h3>
+<p>Продвижение сайта в поисковых системах.</p>
+</div>
+
+<div class="card">
+<h3>SMM</h3>
+<p>Реклама и продвижение в социальных сетях.</p>
+</div>
+
+<div class="card">
+<h3>Создание сайтов</h3>
+<p>Современные сайты для бизнеса и брендов.</p>
+</div>
+</div>
+</section>
+
+<section class="about">
+<h2>О компании</h2>
+<p>
+Мы помогаем компаниям привлекать новых клиентов с помощью
+эффективной интернет-рекламы и цифрового маркетинга.
+</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>Контакты</h2>
+<p>Телефон: +998 XX XXX XX XX</p>
+<p>Email: info@advision.uz</p>
+</section>
+
+<footer>
+<p>© 2026 AdVision. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
